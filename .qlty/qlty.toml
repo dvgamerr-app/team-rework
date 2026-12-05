@@ -1,0 +1,38 @@
+config_version = "0"
+
+exclude_patterns = [".semgrep.yaml", "**/node_modules/**", "**/dist/**", "**/target/**", "coverage/**"]
+
+[[source]]
+name = "default"
+default = true
+
+[[plugin]]
+name = "trufflehog"
+
+[[plugin]]
+name = "osv-scanner"
+
+[[plugin]]
+name = "semgrep"
+
+[[plugin]]
+name = "zizmor"
+
+[[plugin]]
+name = "checkov"
+
+[[plugin]]
+name = "hadolint"
+
+[[plugin]]
+name = "shellcheck"
+
+[[plugin]]
+name = "actionlint"
+
+[[plugin]]
+name = "prettier"
+
+[[plugin]]
+name = "ripgrep"
+mode = "comment"
